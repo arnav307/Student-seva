@@ -11,6 +11,10 @@ const VARIANT_STYLES = {
     pill: "bg-indigo-50 text-indigo-700 ring-indigo-100",
     dot: "bg-indigo-600",
   },
+  success: {
+    pill: "bg-emerald-50 text-emerald-700 ring-emerald-100",
+    dot: "bg-emerald-500",
+  },
   neutral: {
     pill: "bg-slate-100 text-slate-600 ring-slate-200/70",
     dot: "bg-slate-500",

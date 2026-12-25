@@ -27,3 +27,13 @@ export async function fetchStudentCourses(signal) {
   }
   return response.json();
 }
+
+export async function fetchStudentAssignments(signal) {
+  const response = await fetch(`${API_BASE_URL}/student/assignments/`, {
+    signal,
+  });
+  if (!response.ok) {
+    throw new Error(`Assignments request failed with status ${response.status}`);
+  }
+  return response.json();
+}

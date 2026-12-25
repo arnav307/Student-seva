@@ -4,6 +4,7 @@ import { TopBar } from "./components/layout/TopBar";
 import { Button } from "./components/ui/Button";
 import { Card } from "./components/ui/Card";
 import { NAV_ITEMS } from "./constants/navigation";
+import { AssignmentsPage } from "./pages/AssignmentsPage";
 import { CoursesPage } from "./pages/CoursesPage";
 import { DashboardPage } from "./pages/DashboardPage";
 import { fetchStudentDashboard } from "./services/api";
@@ -68,6 +69,11 @@ function App() {
             />
           ) : activeNav === "courses" ? (
             <CoursesPage student={student} />
+          ) : activeNav === "assignments" ? (
+            <AssignmentsPage
+              courseCount={dashboardData?.stats?.enrolledCourses}
+              onNavigate={setActiveNav}
+            />
           ) : (
             <div className="mx-auto max-w-6xl">
               <Card>
