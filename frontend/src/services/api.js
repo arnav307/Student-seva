@@ -37,3 +37,13 @@ export async function fetchStudentAssignments(signal) {
   }
   return response.json();
 }
+
+export async function fetchStudentCalendar(signal) {
+  const response = await fetch(`${API_BASE_URL}/student/calendar/`, {
+    signal,
+  });
+  if (!response.ok) {
+    throw new Error(`Calendar request failed with status ${response.status}`);
+  }
+  return response.json();
+}

@@ -5,6 +5,7 @@ import { Button } from "./components/ui/Button";
 import { Card } from "./components/ui/Card";
 import { NAV_ITEMS } from "./constants/navigation";
 import { AssignmentsPage } from "./pages/AssignmentsPage";
+import { CalendarPage } from "./pages/CalendarPage";
 import { CoursesPage } from "./pages/CoursesPage";
 import { DashboardPage } from "./pages/DashboardPage";
 import { fetchStudentDashboard } from "./services/api";
@@ -74,6 +75,8 @@ function App() {
               courseCount={dashboardData?.stats?.enrolledCourses}
               onNavigate={setActiveNav}
             />
+          ) : activeNav === "calendar" ? (
+            <CalendarPage />
           ) : (
             <div className="mx-auto max-w-6xl">
               <Card>
