@@ -8,6 +8,7 @@ import { AssignmentsPage } from "./pages/AssignmentsPage";
 import { CalendarPage } from "./pages/CalendarPage";
 import { CoursesPage } from "./pages/CoursesPage";
 import { DashboardPage } from "./pages/DashboardPage";
+import { DeadlineWarningsPage } from "./pages/DeadlineWarningsPage";
 import { fetchStudentDashboard } from "./services/api";
 
 function App() {
@@ -77,6 +78,8 @@ function App() {
             />
           ) : activeNav === "calendar" ? (
             <CalendarPage />
+          ) : activeNav === "warnings" ? (
+            <DeadlineWarningsPage onNavigate={setActiveNav} />
           ) : (
             <div className="mx-auto max-w-6xl">
               <Card>

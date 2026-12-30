@@ -47,3 +47,15 @@ export async function fetchStudentCalendar(signal) {
   }
   return response.json();
 }
+
+export async function fetchStudentDeadlineWarnings(signal) {
+  const response = await fetch(`${API_BASE_URL}/student/deadline-warnings/`, {
+    signal,
+  });
+  if (!response.ok) {
+    throw new Error(
+      `Deadline warnings request failed with status ${response.status}`
+    );
+  }
+  return response.json();
+}
